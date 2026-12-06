@@ -33,7 +33,7 @@ pixel. `tools/snapshot.swift` says what the arguments mean.
 
 ## Keeping it true
 
-The page describes the app, so it changes when the app does. Three things
+The page describes the app, so it changes when the app does. Two things
 come from the app's repository rather than being written here:
 
 - **What the app does and does not do.** The page's feature list and its
@@ -48,8 +48,6 @@ come from the app's repository rather than being written here:
 
   Then, here, `tools/make-shots.sh <that folder>` puts the ones the page
   uses into `shots/`, cropped the way the page shows them.
-- **The links.** They point at the `desktop-rewrite` branch, where the app
-  is being developed. When that branch is merged, change them.
 
 The icons and the card are rendered from `favicon.svg` and the pages in
 `tools/`. After changing the mark, or the words on the card in
